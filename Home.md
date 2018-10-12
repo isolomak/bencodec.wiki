@@ -1,7 +1,6 @@
 <a name="module_bencodec"></a>
 
 ## bencodec : <code>Object</code>
-Bencodec
 
 **Example**  
 ```js
